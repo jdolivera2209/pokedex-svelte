@@ -1,0 +1,29 @@
+body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #f4f6fb; color: #222; }
+.title { text-align: center; font-size: 2.5rem; color: #e3350d; }
+.contenedor { max-width: 1100px; margin: auto; padding: 0 16px 40px; }
+
+.buscador { display: flex; gap: 8px; margin-bottom: 16px; }
+.buscador input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 8px; }
+
+.botones { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; font-weight: bold; }
+.boton { padding: 8px 16px; border: none; border-radius: 8px; background: #3b4cca; color: #fff; font-weight: bold; cursor: pointer; }
+.boton:disabled { background: #aaa; cursor: not-allowed; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 14px; padding: 16px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,.1); position: relative; transition: transform .2s; }
+.card:hover { transform: translateY(-5px); }
+.card img { width: 140px; height: 140px; }
+.card h2 { text-transform: capitalize; margin: 8px 0; }
+.numero { position: absolute; top: 10px; right: 14px; color: #999; font-weight: bold; }
+
+.tipos { display: flex; justify-content: center; gap: 6px; margin-bottom: 8px; }
+.tipo { padding: 3px 10px; border-radius: 12px; color: #fff; font-size: .8rem; text-transform: capitalize; background: #777; }
+.fire { background: #f08030; } .water { background: #6890f0; } .grass { background: #78c850; }
+.electric { background: #f8d030; } .poison { background: #a040a0; } .bug { background: #a8b820; }
+.flying { background: #a890f0; } .normal { background: #a8a878; } .ground { background: #e0c068; }
+.psychic { background: #f85888; } .fighting { background: #c03028; } .rock { background: #b8a038; }
+.ghost { background: #705898; } .ice { background: #98d8d8; } .dragon { background: #7038f8; }
+.fairy { background: #ee99ac; } .steel { background: #b8b8d0; } .dark { background: #705848; }
+
+.mensaje { text-align: center; font-size: 1.2rem; }
+.error { color: #e3350d; }
